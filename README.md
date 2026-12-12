@@ -9,9 +9,9 @@ ASUS ROG + RTX 5060 Laptop (1920×1200, 165 Hz) üçün hazırlanıb, istənilə
 
 | Fayl | Nə üçün |
 |---|---|
-| [Ghost-Display-Tuner-Setup-1.2.0-x64.exe](https://github.com/knownns/GhostDisplay/releases/latest) | Quraşdırıcı (admin lazım deyil): Start menyusu, masaüstü qısayolu, avtostart, Uninstall |
-| [Ghost-Display-Tuner-1.2.0-portable.exe](https://github.com/knownns/GhostDisplay/releases/latest) | Quraşdırmasız, birbaşa işləyir |
-| [SHA256SUMS.txt](https://github.com/knownns/GhostDisplay/releases/latest) | Faylların düzgünlüyünü yoxlamaq üçün |
+| [Ghost-Display-Tuner-Setup-1.2.0-x64.exe](Installer/Ghost-Display-Tuner-Setup-1.2.0-x64.exe) | Quraşdırıcı (admin lazım deyil): Start menyusu, masaüstü qısayolu, avtostart, Uninstall |
+| [Ghost-Display-Tuner-1.2.0-portable.exe](Installer/Ghost-Display-Tuner-1.2.0-portable.exe) | Quraşdırmasız, birbaşa işləyir |
+| [SHA256SUMS.txt](Installer/SHA256SUMS.txt) | Faylların düzgünlüyünü yoxlamaq üçün |
 
 İmzalanmayıb — Windows "Windows protected your PC" desə: **More info → Run anyway**.
 
@@ -73,7 +73,7 @@ Başlanğıcda problem tapılsa, tray bildirişi göstərilir.
 Bütün elementlər (sürüşkənlər, açarlar, düymələr) proqramın özü tərəfindən çəkilir və ekranın miqyasına (100–300 % DPI) uyğunlaşır — yazılar üst-üstə düşmür. Pəncərə ekrana sığmasa, bölmələr sürüşdürülür.
 
 ## Build
-`Source/build.sh` — Mono `mcs` (+ System.Management) (C# 6, .NET Framework 4.5 hədəfi, x64) + NSIS. Nəticə `Installer/` qovluğuna yazılır (repoda saxlanılmır — hazır fayllar **Releases** bölməsindədir).
+`Source/build.sh` — Mono `mcs` (+ System.Management) (C# 6, .NET Framework 4.5 hədəfi, x64) + NSIS. Nəticə `Installer/` qovluğuna yazılır.
 
 ## Məhdudiyyətlər
 - IPS ekran əsl OLED qarası verə bilməz (arxa işıq); proqram mümkün olan ən dərin qaranı verir.

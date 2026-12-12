@@ -1,0 +1,2 @@
+d03b9e0d4d85c1546ca338a264793f0b263fdb38664b0c3684d91a98bb67e332  Ghost-Display-Tuner-1.2.0-portable.exe
+af6cef0b78a5008b8fddc9ea95b3499288c79acab00d5745dc352ace66a5e0f7  Ghost-Display-Tuner-Setup-1.2.0-x64.exe
